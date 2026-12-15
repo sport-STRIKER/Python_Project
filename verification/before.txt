@@ -1,0 +1,24 @@
+........................................................................ [ 30%]
+........................................................................ [ 61%]
+........................................................................ [ 92%]
+..................                                                       [100%]
+=============================== warnings summary ===============================
+../../../../opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/anyio/pytest_plugin.py:14
+  /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+tests/test_lab2_edges.py::test_cli_module_entry_point
+  <frozen runpy>:128: RuntimeWarning: 'lab2.cli' found in sys.modules after import of package 'lab2', but prior to execution of 'lab2.cli'; this may result in unpredictable behaviour
+
+tests/test_lab2_edges.py::test_profiling_module_entry_point
+  <frozen runpy>:128: RuntimeWarning: 'lab2.profiling' found in sys.modules after import of package 'lab2', but prior to execution of 'lab2.profiling'; this may result in unpredictable behaviour
+
+tests/test_lab2_edges.py::test_mlflow_tracker_handles_existing_experiment_and_artifact
+  /home/agent/.local/lib/python3.12/site-packages/mlflow/store/tracking/sqlalchemy_store.py:357: SADeprecationWarning: The ``noload`` loader strategy is deprecated and will be removed in a future release.  This option produces incorrect results by returning ``None`` for related items. (deprecated since: 2.1)
+    sqlalchemy.orm.configure_mappers()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+234 passed, 4 warnings in 15.63s
