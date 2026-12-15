@@ -1,0 +1,45 @@
+{
+  "assignments": [
+    {
+      "assignment_id": "lab1-python-core",
+      "title": "ЛР 1. Приём и расширяемость (Python Core)",
+      "allowed_templates": [
+        "def solve(data):",
+        "    return result"
+      ],
+      "required_sections": [
+        "ai_declaration"
+      ],
+      "min_non_empty_lines": 3,
+      "max_score": 100
+    },
+    {
+      "assignment_id": "lab1-ai-mlops",
+      "title": "ЛР 1. Приём и расширяемость (AI и MLOps)",
+      "allowed_templates": [
+        "def build_manifest(records):",
+        "    return [r.content_hash for r in records]"
+      ],
+      "required_sections": [
+        "ai_declaration",
+        "manifest"
+      ],
+      "min_non_empty_lines": 3,
+      "max_score": 100
+    },
+    {
+      "assignment_id": "lab2-similarity",
+      "title": "ЛР 2. Анализ сходства и оценка качества (ML и MLOps)",
+      "allowed_templates": [
+        "def solve(data):",
+        "    return result"
+      ],
+      "required_sections": [
+        "ai_declaration",
+        "similarity"
+      ],
+      "min_non_empty_lines": 3,
+      "max_score": 100
+    }
+  ]
+}
