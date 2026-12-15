@@ -1,0 +1,14 @@
+*
+!requirements-*.txt
+!src/
+!src/**
+!data/
+!data/assignments.json
+!data/corpus.jsonl
+!data/submissions.jsonl
+!artifacts/
+!artifacts/lab2/
+!artifacts/lab2/experiment.json
+**/__pycache__
+**/*.egg-info
+data/auth.json

@@ -1,0 +1,61 @@
+services:
+  mlflow:
+    build:
+      context: .
+      target: tracking
+    command:
+      - --host
+      - 0.0.0.0
+      - --port
+      - "5000"
+      - --workers
+      - "1"
+      - --backend-store-uri
+      - sqlite:////state/mlflow.db
+      - --serve-artifacts
+      - --artifacts-destination
+      - /state/artifacts
+      - --allowed-hosts
+      - mlflow:5000,localhost:5000,127.0.0.1:5000
+    volumes:
+      - tracking:/state
+    ports:
+      - "127.0.0.1:5000:5000"
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:5000/health',timeout=3)"]
+      interval: 5s
+      timeout: 4s
+      retries: 20
+  api:
+    build:
+      context: .
+      target: api
+    depends_on:
+      mlflow:
+        condition: service_healthy
+    environment:
+      MLFLOW_TRACKING_URI: http://mlflow:5000
+      MLFLOW_HTTP_REQUEST_MAX_RETRIES: "1"
+      MLFLOW_HTTP_REQUEST_TIMEOUT: "5"
+      MAX_ATTEMPTS: ${MAX_ATTEMPTS:-3}
+      MODEL_URL: ${MODEL_URL:-}
+      MODEL_NAME: ${MODEL_NAME:-}
+      MODEL_KEY: ${MODEL_KEY:-}
+    volumes:
+      - jobs:/state
+      - type: bind
+        source: ./.lab4-auth.json
+        target: /run/lab4/auth.json
+        read_only: true
+        bind:
+          create_host_path: false
+    ports:
+      - "127.0.0.1:8000:8000"
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready',timeout=3)"]
+      interval: 5s
+      timeout: 4s
+      retries: 20
+volumes:
+  tracking: {}
+  jobs: {}
