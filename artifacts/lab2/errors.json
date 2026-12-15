@@ -1,0 +1,103 @@
+[
+  {
+    "kind": "template_false_positive",
+    "pair_id": "pair-TPL-04-template",
+    "family_id": "test-TPL-04",
+    "derivation_relation": false,
+    "template_only": true,
+    "score": 0.2903225806451613,
+    "score_jaccard": 0.2903225806451613,
+    "score_tfidf": 0.23112514968239697,
+    "predicted_baseline": false,
+    "predicted_model": true,
+    "evidence_1": [
+      {
+        "source": "code",
+        "line_start": 2,
+        "line_end": 2
+      },
+      {
+        "source": "code",
+        "line_start": 4,
+        "line_end": 5
+      }
+    ],
+    "evidence_2": [
+      {
+        "source": "code",
+        "line_start": 2,
+        "line_end": 4
+      }
+    ],
+    "explanation": "Срабатывание на общем разрешённом шаблоне и близком boilerplate: это сигнал для ручного разбора, а не вывод о нарушении."
+  },
+  {
+    "kind": "template_false_positive",
+    "pair_id": "pair-TPL-05-template",
+    "family_id": "test-TPL-05",
+    "derivation_relation": false,
+    "template_only": true,
+    "score": 0.3103448275862069,
+    "score_jaccard": 0.3103448275862069,
+    "score_tfidf": 0.4493759858895475,
+    "predicted_baseline": false,
+    "predicted_model": true,
+    "evidence_1": [
+      {
+        "source": "code",
+        "line_start": 2,
+        "line_end": 2
+      },
+      {
+        "source": "code",
+        "line_start": 4,
+        "line_end": 6
+      }
+    ],
+    "evidence_2": [
+      {
+        "source": "code",
+        "line_start": 2,
+        "line_end": 4
+      }
+    ],
+    "explanation": "Срабатывание на общем разрешённом шаблоне и близком boilerplate: это сигнал для ручного разбора, а не вывод о нарушении."
+  },
+  {
+    "kind": "false_positive",
+    "pair_id": "pair-IND-05-independent",
+    "family_id": "test-IND-05",
+    "derivation_relation": false,
+    "template_only": false,
+    "score": 0.3103448275862069,
+    "score_jaccard": 0.3103448275862069,
+    "score_tfidf": 0.603968184127293,
+    "predicted_baseline": false,
+    "predicted_model": true,
+    "evidence_1": [
+      {
+        "source": "code",
+        "line_start": 2,
+        "line_end": 5
+      }
+    ],
+    "evidence_2": [
+      {
+        "source": "code",
+        "line_start": 2,
+        "line_end": 2
+      },
+      {
+        "source": "code",
+        "line_start": 4,
+        "line_end": 4
+      },
+      {
+        "source": "code",
+        "line_start": 6,
+        "line_end": 6
+      }
+    ],
+    "explanation": "Независимые решения получили высокий score из-за общих конструкций; порог следует перепроверять на новом корпусе."
+  }
+]

@@ -1,0 +1,433 @@
+{
+  "seed": 20261204,
+  "threshold": 1.0,
+  "train_pair_ids": [
+    "pair-F01-base-exact",
+    "pair-F01-base-format",
+    "pair-F01-base-rename",
+    "pair-F01-format-rename",
+    "pair-F01-same-student",
+    "pair-F02-base-exact",
+    "pair-F02-base-format",
+    "pair-F02-base-rename",
+    "pair-F02-format-rename",
+    "pair-F03-base-exact",
+    "pair-F03-base-format",
+    "pair-F03-base-rename",
+    "pair-F03-format-rename",
+    "pair-F04-base-exact",
+    "pair-F04-base-format",
+    "pair-F04-base-rename",
+    "pair-F04-format-rename",
+    "pair-F05-base-exact",
+    "pair-F05-base-format",
+    "pair-F05-base-rename",
+    "pair-F05-format-rename",
+    "pair-F06-base-exact",
+    "pair-F06-base-format",
+    "pair-F06-base-rename",
+    "pair-F06-format-rename",
+    "pair-IND-01-independent",
+    "pair-IND-02-independent",
+    "pair-IND-03-independent",
+    "pair-TPL-01-template",
+    "pair-TPL-02-template",
+    "pair-TPL-03-template"
+  ],
+  "test_pair_ids": [
+    "pair-F07-base-exact",
+    "pair-F07-base-format",
+    "pair-F07-base-rename",
+    "pair-F07-format-rename",
+    "pair-F07-same-student",
+    "pair-F08-base-exact",
+    "pair-F08-base-format",
+    "pair-F08-base-rename",
+    "pair-F08-format-rename",
+    "pair-F09-base-exact",
+    "pair-F09-base-format",
+    "pair-F09-base-rename",
+    "pair-F09-format-rename",
+    "pair-F09-same-student",
+    "pair-F10-base-exact",
+    "pair-F10-base-format",
+    "pair-F10-base-rename",
+    "pair-F10-format-rename",
+    "pair-IND-04-independent",
+    "pair-IND-05-independent",
+    "pair-TPL-04-template",
+    "pair-TPL-05-template"
+  ],
+  "train_families": [
+    "train-F01",
+    "train-F02",
+    "train-F03",
+    "train-F04",
+    "train-F05",
+    "train-F06",
+    "train-IND-01",
+    "train-IND-02",
+    "train-IND-03",
+    "train-TPL-01",
+    "train-TPL-02",
+    "train-TPL-03"
+  ],
+  "test_families": [
+    "test-F07",
+    "test-F08",
+    "test-F09",
+    "test-F10",
+    "test-IND-04",
+    "test-IND-05",
+    "test-TPL-04",
+    "test-TPL-05"
+  ],
+  "baseline_train": {
+    "confusion_matrix": {
+      "tn": 7,
+      "fp": 0,
+      "fn": 0,
+      "tp": 24
+    },
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "undefined_rate": 0.03225806451612903,
+    "predicted_positive": 24,
+    "total": 31
+  },
+  "baseline_test": {
+    "confusion_matrix": {
+      "tn": 6,
+      "fp": 0,
+      "fn": 0,
+      "tp": 16
+    },
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "undefined_rate": 0.09090909090909091,
+    "predicted_positive": 16,
+    "total": 22
+  },
+  "model_train": {
+    "confusion_matrix": {
+      "tn": 2,
+      "fp": 5,
+      "fn": 0,
+      "tp": 24
+    },
+    "precision": 0.8275862068965517,
+    "recall": 1.0,
+    "f1": 0.9056603773584906,
+    "undefined_rate": 0.03225806451612903,
+    "predicted_positive": 29,
+    "total": 31
+  },
+  "model_test": {
+    "confusion_matrix": {
+      "tn": 3,
+      "fp": 3,
+      "fn": 0,
+      "tp": 16
+    },
+    "precision": 0.8421052631578947,
+    "recall": 1.0,
+    "f1": 0.9142857142857143,
+    "undefined_rate": 0.09090909090909091,
+    "predicted_positive": 19,
+    "total": 22
+  },
+  "model": {
+    "kind": "LogisticPairModel",
+    "coefficients": [
+      1.5186044497608155,
+      1.1055368315580263,
+      -0.14890754278153603,
+      -0.3146899425673833
+    ],
+    "intercept": -0.46359748534891904,
+    "feature_names": [
+      "jaccard",
+      "tfidf",
+      "matches_template",
+      "undefined"
+    ]
+  },
+  "undefined_test": 2,
+  "review_required_test": [
+    "pair-F08-base-format",
+    "pair-F10-base-rename",
+    "pair-F07-format-rename",
+    "pair-F08-base-exact",
+    "pair-F09-base-rename",
+    "pair-F10-format-rename",
+    "pair-F08-base-rename",
+    "pair-F07-base-format",
+    "pair-F07-base-rename",
+    "pair-F09-base-exact",
+    "pair-F10-base-format",
+    "pair-F07-base-exact",
+    "pair-F10-base-exact",
+    "pair-F09-format-rename",
+    "pair-F09-base-format",
+    "pair-F08-format-rename"
+  ],
+  "review_required_count": 16,
+  "review_table": [
+    {
+      "pair_id": "pair-F08-base-format",
+      "score": 1.0,
+      "undefined": false,
+      "review_required": true
+    },
+    {
+      "pair_id": "pair-F10-base-rename",
+      "score": 1.0,
+      "undefined": false,
+      "review_required": true
+    },
+    {
+      "pair_id": "pair-IND-05-independent",
+      "score": 0.3103448275862069,
+      "undefined": false,
+      "review_required": false
+    },
+    {
+      "pair_id": "pair-F07-format-rename",
+      "score": 1.0,
+      "undefined": false,
+      "review_required": true
+    },
+    {
+      "pair_id": "pair-F08-base-exact",
+      "score": 1.0,
+      "undefined": false,
+      "review_required": true
+    },
+    {
+      "pair_id": "pair-TPL-05-template",
+      "score": 0.3103448275862069,
+      "undefined": false,
+      "review_required": false
+    },
+    {
+      "pair_id": "pair-F09-base-rename",
+      "score": 1.0,
+      "undefined": false,
+      "review_required": true
+    },
+    {
+      "pair_id": "pair-F10-format-rename",
+      "score": 1.0,
+      "undefined": false,
+      "review_required": true
+    },
+    {
+      "pair_id": "pair-F08-base-rename",
+      "score": 1.0,
+      "undefined": false,
+      "review_required": true
+    },
+    {
+      "pair_id": "pair-F07-base-format",
+      "score": 1.0,
+      "undefined": false,
+      "review_required": true
+    },
+    {
+      "pair_id": "pair-F07-base-rename",
+      "score": 1.0,
+      "undefined": false,
+      "review_required": true
+    },
+    {
+      "pair_id": "pair-F09-base-exact",
+      "score": 1.0,
+      "undefined": false,
+      "review_required": true
+    },
+    {
+      "pair_id": "pair-F10-base-format",
+      "score": 1.0,
+      "undefined": false,
+      "review_required": true
+    },
+    {
+      "pair_id": "pair-IND-04-independent",
+      "score": 0.05405405405405406,
+      "undefined": false,
+      "review_required": false
+    },
+    {
+      "pair_id": "pair-F07-same-student",
+      "score": null,
+      "undefined": true,
+      "review_required": false
+    },
+    {
+      "pair_id": "pair-F07-base-exact",
+      "score": 1.0,
+      "undefined": false,
+      "review_required": true
+    },
+    {
+      "pair_id": "pair-F10-base-exact",
+      "score": 1.0,
+      "undefined": false,
+      "review_required": true
+    },
+    {
+      "pair_id": "pair-TPL-04-template",
+      "score": 0.2903225806451613,
+      "undefined": false,
+      "review_required": false
+    },
+    {
+      "pair_id": "pair-F09-same-student",
+      "score": null,
+      "undefined": true,
+      "review_required": false
+    },
+    {
+      "pair_id": "pair-F09-format-rename",
+      "score": 1.0,
+      "undefined": false,
+      "review_required": true
+    },
+    {
+      "pair_id": "pair-F09-base-format",
+      "score": 1.0,
+      "undefined": false,
+      "review_required": true
+    },
+    {
+      "pair_id": "pair-F08-format-rename",
+      "score": 1.0,
+      "undefined": false,
+      "review_required": true
+    }
+  ],
+  "config": {
+    "allowed_templates": [
+      "def solve(data):",
+      "    return result"
+    ],
+    "ngram_range": [
+      1,
+      3
+    ],
+    "threshold_rule": "max_f1_on_train",
+    "seed": 20261204,
+    "report_version": "lab2-report-v1"
+  },
+  "config_hash": "c7784948b6a133838156b61b7a82b92a6b8ddad9f69610a350b6cacd34b0827e",
+  "tfidf": {
+    "documents": 38,
+    "vocabulary": 272
+  },
+  "error_cases": [
+    {
+      "kind": "template_false_positive",
+      "pair_id": "pair-TPL-04-template",
+      "family_id": "test-TPL-04",
+      "derivation_relation": false,
+      "template_only": true,
+      "score": 0.2903225806451613,
+      "score_jaccard": 0.2903225806451613,
+      "score_tfidf": 0.23112514968239697,
+      "predicted_baseline": false,
+      "predicted_model": true,
+      "evidence_1": [
+        {
+          "source": "code",
+          "line_start": 2,
+          "line_end": 2
+        },
+        {
+          "source": "code",
+          "line_start": 4,
+          "line_end": 5
+        }
+      ],
+      "evidence_2": [
+        {
+          "source": "code",
+          "line_start": 2,
+          "line_end": 4
+        }
+      ],
+      "explanation": "Срабатывание на общем разрешённом шаблоне и близком boilerplate: это сигнал для ручного разбора, а не вывод о нарушении."
+    },
+    {
+      "kind": "template_false_positive",
+      "pair_id": "pair-TPL-05-template",
+      "family_id": "test-TPL-05",
+      "derivation_relation": false,
+      "template_only": true,
+      "score": 0.3103448275862069,
+      "score_jaccard": 0.3103448275862069,
+      "score_tfidf": 0.4493759858895475,
+      "predicted_baseline": false,
+      "predicted_model": true,
+      "evidence_1": [
+        {
+          "source": "code",
+          "line_start": 2,
+          "line_end": 2
+        },
+        {
+          "source": "code",
+          "line_start": 4,
+          "line_end": 6
+        }
+      ],
+      "evidence_2": [
+        {
+          "source": "code",
+          "line_start": 2,
+          "line_end": 4
+        }
+      ],
+      "explanation": "Срабатывание на общем разрешённом шаблоне и близком boilerplate: это сигнал для ручного разбора, а не вывод о нарушении."
+    },
+    {
+      "kind": "false_positive",
+      "pair_id": "pair-IND-05-independent",
+      "family_id": "test-IND-05",
+      "derivation_relation": false,
+      "template_only": false,
+      "score": 0.3103448275862069,
+      "score_jaccard": 0.3103448275862069,
+      "score_tfidf": 0.603968184127293,
+      "predicted_baseline": false,
+      "predicted_model": true,
+      "evidence_1": [
+        {
+          "source": "code",
+          "line_start": 2,
+          "line_end": 5
+        }
+      ],
+      "evidence_2": [
+        {
+          "source": "code",
+          "line_start": 2,
+          "line_end": 2
+        },
+        {
+          "source": "code",
+          "line_start": 4,
+          "line_end": 4
+        },
+        {
+          "source": "code",
+          "line_start": 6,
+          "line_end": 6
+        }
+      ],
+      "explanation": "Независимые решения получили высокий score из-за общих конструкций; порог следует перепроверять на новом корпусе."
+    }
+  ],
+  "fingerprint": "712a79ab3894d08941fcbfc33ac7d49eaa6e397aa34a416bd32212a5fc3046d5"
+}

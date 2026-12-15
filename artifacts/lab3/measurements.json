@@ -1,0 +1,73 @@
+{
+  "jobs": 20,
+  "delay_s": 0.05,
+  "repeats": 3,
+  "load_model": "20 jobs; delay=0.05s per job; cpu_iterations=40000 SHA-256 rounds",
+  "rows": [
+    {
+      "mode": "delay-io",
+      "concurrency": 1,
+      "jobs": 20,
+      "wall_s": 1.054342830000678,
+      "throughput_per_s": 18.969162051386206,
+      "errors": 0,
+      "runs_s": [
+        1.054342830000678,
+        1.0568457709996437,
+        1.054098239999803
+      ]
+    },
+    {
+      "mode": "delay-io",
+      "concurrency": 3,
+      "jobs": 20,
+      "wall_s": 0.37545663899982173,
+      "throughput_per_s": 53.26846810667129,
+      "errors": 0,
+      "runs_s": [
+        0.374650620000466,
+        0.37545663899982173,
+        0.387841979998484
+      ]
+    },
+    {
+      "mode": "cpu-sequential",
+      "concurrency": 1,
+      "jobs": 20,
+      "wall_s": 0.9037269039999956,
+      "throughput_per_s": 22.130579394591198,
+      "errors": 0,
+      "runs_s": [
+        0.8652170700006536,
+        0.9037269039999956,
+        0.9711040600013803
+      ]
+    },
+    {
+      "mode": "cpu-threads",
+      "concurrency": 3,
+      "jobs": 20,
+      "wall_s": 1.0889251699991291,
+      "throughput_per_s": 18.366734970425924,
+      "errors": 0,
+      "runs_s": [
+        1.0889251699991291,
+        1.099854817999585,
+        1.0868343760012067
+      ]
+    },
+    {
+      "mode": "cpu-processes",
+      "concurrency": 3,
+      "jobs": 20,
+      "wall_s": 0.5002965309995488,
+      "throughput_per_s": 39.9762915805987,
+      "errors": 0,
+      "runs_s": [
+        0.5002965309995488,
+        0.4590342480005347,
+        0.5197060909995344
+      ]
+    }
+  ]
+}
